@@ -1,0 +1,82 @@
+{
+  "common": {
+    "todo": "Todo",
+    "settings": "Settings",
+    "create": "New",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "refresh": "Refresh",
+    "loading": "Loading..."
+  },
+  "task": {
+    "title": "Title",
+    "description": "Description",
+    "importance": "Importance",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "progress": "Progress",
+    "deadline": "Deadline",
+    "reminder": "Reminder",
+    "noDeadline": "No deadline",
+    "noReminder": "No reminder",
+    "newTask": "New Task",
+    "editTask": "Edit Task",
+    "activeCount": "{count} active",
+    "noTasks": "No tasks for this day",
+    "createTask": "+ Create Task",
+    "migrated": "Migrated",
+    "taskPlaceholder": "Task title",
+    "descPlaceholder": "Optional"
+  },
+  "deadline": {
+    "overdue": "Overdue {days}d",
+    "dueToday": "Due today",
+    "daysLeft": "{days}d left",
+    "noDeadline": ""
+  },
+  "settings": {
+    "title": "Settings",
+    "deadlineRules": "Deadline Color Rules",
+    "deadlineRulesDesc": "Customize how task colors change as the deadline approaches.",
+    "saveRules": "Save Rules",
+    "imageDirectory": "Image Directory",
+    "imageDirectoryDesc": "Choose a folder with images for todo backgrounds.",
+    "selectDirectory": "Select Directory",
+    "changeDirectory": "Change Directory",
+    "availableImages": "Available images",
+    "displayMode": "Default Display Mode",
+    "fit": "Fit",
+    "stretch": "Stretch",
+    "pixel": "Original",
+    "language": "Language",
+    "chinese": "Chinese",
+    "english": "English",
+    "iconStyle": "Icon Style",
+    "iconColor": "Icon Color",
+    "iconOpacity": "Icon Opacity",
+    "directoryUpdated": "Directory updated"
+  },
+  "migration": {
+    "tasksMigrated": "{count} task(s) migrated from {date}",
+    "description": "Unfinished tasks have been carried forward with progress preserved. Migrated tasks are highlighted in red."
+  },
+  "filter": {
+    "all": "All",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "deadlineRules": {
+    "overdue": "Overdue",
+    "dueToday": "Due Today",
+    "nearing": "Nearing",
+    "normal": "Normal",
+    "within": "Within",
+    "days": "days"
+  }
+}

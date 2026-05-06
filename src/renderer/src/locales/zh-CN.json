@@ -1,0 +1,82 @@
+{
+  "common": {
+    "todo": "待办事项",
+    "settings": "设置",
+    "create": "新建",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "back": "返回",
+    "refresh": "刷新",
+    "loading": "加载中..."
+  },
+  "task": {
+    "title": "标题",
+    "description": "描述",
+    "importance": "重要性",
+    "high": "高",
+    "medium": "中",
+    "low": "低",
+    "progress": "进度",
+    "deadline": "截止日期",
+    "reminder": "提醒时间",
+    "noDeadline": "无截止日期",
+    "noReminder": "无提醒",
+    "newTask": "新建任务",
+    "editTask": "编辑任务",
+    "activeCount": "{count} 个待办",
+    "noTasks": "今日无任务",
+    "createTask": "+ 创建任务",
+    "migrated": "已迁移",
+    "taskPlaceholder": "任务标题",
+    "descPlaceholder": "选填"
+  },
+  "deadline": {
+    "overdue": "逾期 {days} 天",
+    "dueToday": "今天截止",
+    "daysLeft": "剩余 {days} 天",
+    "noDeadline": ""
+  },
+  "settings": {
+    "title": "设置",
+    "deadlineRules": "截止日期颜色规则",
+    "deadlineRulesDesc": "自定义任务颜色随截止日期临近的变化方式。",
+    "saveRules": "保存规则",
+    "imageDirectory": "图片目录",
+    "imageDirectoryDesc": "选择包含待办事项背景图片的文件夹。",
+    "selectDirectory": "选择目录",
+    "changeDirectory": "更改目录",
+    "availableImages": "可用图片数",
+    "displayMode": "默认显示模式",
+    "fit": "适应",
+    "stretch": "拉伸",
+    "pixel": "原尺寸",
+    "language": "语言",
+    "chinese": "中文",
+    "english": "English",
+    "iconStyle": "图标样式",
+    "iconColor": "图标颜色",
+    "iconOpacity": "图标透明度",
+    "directoryUpdated": "目录已更新"
+  },
+  "migration": {
+    "tasksMigrated": "{count} 个任务已从 {date} 迁移",
+    "description": "未完成的任务已保持进度延续。迁移的任务以红色高亮显示。"
+  },
+  "filter": {
+    "all": "全部",
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "deadlineRules": {
+    "overdue": "逾期",
+    "dueToday": "今天截止",
+    "nearing": "临近",
+    "normal": "正常",
+    "within": "在",
+    "days": "天内"
+  }
+}
